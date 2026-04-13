@@ -1,4 +1,4 @@
-# anynavs
+# sbti-test
 
 Static personality-test site: build copies `template/` → `dist/` and injects [`config.json`](./config.json) into `index.html`. Node **≥ 20**.
 
@@ -21,14 +21,14 @@ Edit **`config.json`** (site URL, SEO meta, related / friend links). Re-run `npm
 
 ## Deploy
 
-**Replace the repository URL** in each link with your public Git remote (HTTPS), e.g. `https://github.com/your-org/anynavs` or your GitLab URL.
+Repository: **`https://github.com/SBTIAI/sbti-test`**
 
 | Platform | One-click |
 |----------|-----------|
-| **Vercel** | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fyour-org%2Fanynavs) |
-| **Netlify** | [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/your-org/anynavs) |
-| **Cloudflare Pages** | [![Deploy to Cloudflare Pages](https://img.shields.io/badge/Deploy-Cloudflare%20Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://dash.cloudflare.com/) |
-| **Render** | [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/your-org/anynavs) |
+| **Vercel** | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSBTIAI%2Fsbti-test) |
+| **Netlify** | [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/SBTIAI/sbti-test) |
+| **Cloudflare Pages** | [![Deploy to Cloudflare Pages](https://img.shields.io/badge/Deploy-Cloudflare%20Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://dash.cloudflare.com/pages/new) |
+| **Render** | [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/SBTIAI/sbti-test) |
 
 Manual settings (if the wizard asks):
 

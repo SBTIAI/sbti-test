@@ -1,4 +1,4 @@
-# anynavs
+# sbti-test
 
 静态人格测试站点：构建时把 `template/` 同步到 `dist/`，并用 [`config.json`](./config.json) 注入 `index.html`。需要 Node **≥ 20**。
 
@@ -21,14 +21,14 @@ npm run preview      # 预览构建结果（SERVE_ROOT=dist）
 
 ## 部署
 
-**请把下面各按钮链接里的仓库地址**换成你公开的 Git HTTPS 地址，例如 `https://github.com/your-org/anynavs` 或你的 GitLab 仓库 URL。
+仓库：**`https://github.com/SBTIAI/sbti-test`**
 
 | 平台 | 一键部署 |
 |------|----------|
-| **Vercel** | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fyour-org%2Fanynavs) |
-| **Netlify** | [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/your-org/anynavs) |
-| **Cloudflare Pages** | [![Deploy to Cloudflare Pages](https://img.shields.io/badge/Deploy-Cloudflare%20Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://dash.cloudflare.com/) |
-| **Render** | [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/your-org/anynavs) |
+| **Vercel** | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSBTIAI%2Fsbti-test) |
+| **Netlify** | [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/SBTIAI/sbti-test) |
+| **Cloudflare Pages** | [![Deploy to Cloudflare Pages](https://img.shields.io/badge/Deploy-Cloudflare%20Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://dash.cloudflare.com/pages/new) |
+| **Render** | [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/SBTIAI/sbti-test) |
 
 向导里若询问：
 
