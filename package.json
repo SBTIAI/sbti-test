@@ -1,0 +1,23 @@
+{
+  "name": "anynavs",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx serve.ts",
+    "serve": "tsx serve.ts",
+    "build": "tsx index.ts",
+    "preview": "SERVE_ROOT=dist tsx serve.ts",
+    "deploy:worker": "npx wrangler deploy --config wrangler.worker.toml"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "firebase": "^12.11.0"
+  }
+}

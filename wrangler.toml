@@ -1,0 +1,9 @@
+# Cloudflare Pages：仅此文件；勿加 `[assets]`（Pages 校验不支持，会构建失败）
+# 仪表盘 / Git 连接：Build command = `npm run build`；输出目录 = `dist`（与 pages_build_output_dir 一致）
+# CLI：`npx wrangler pages deploy dist`（wrangler ≥ 3.45）
+# https://developers.cloudflare.com/pages/functions/wrangler-configuration/
+#
+# Workers 静态资源部署另见 `wrangler.worker.toml`（`npm run deploy:worker`），勿与 Pages 混用
+name = "anynavs"
+compatibility_date = "2026-04-07"
+pages_build_output_dir = "dist"

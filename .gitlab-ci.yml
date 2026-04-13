@@ -1,0 +1,54 @@
+# GitLab Pages：`pages` 任务必须把静态根放在 `public/`（由 dist/ 重命名）
+# 文档: https://docs.gitlab.com/ee/user/project/pages/
+#
+# - 默认分支 push / 从 UI「Run pipeline」且选默认分支 → 部署 Pages
+# - Merge Request → 仅 `build`（npm ci + build），不发布 Pages
+# Settings → CI/CD：勿关闭 Pipelines；需有可用 Runner
+
+workflow:
+    rules:
+        - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+        - if: $CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+        - if: $CI_PIPELINE_SOURCE == "web" && $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+stages:
+    - build
+    - deploy
+
+image: node:22
+
+variables:
+    NPM_CONFIG_FUND: "false"
+    NPM_CONFIG_AUDIT: "false"
+
+cache:
+    key:
+        files:
+            - package-lock.json
+    paths:
+        - node_modules/
+
+# MR 上校验构建；默认分支由 pages 负责构建，避免重复 job
+build:
+    stage: build
+    interruptible: true
+    rules:
+        - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    script:
+        - npm ci
+        - npm run build
+
+pages:
+    stage: deploy
+    interruptible: false
+    rules:
+        - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_PIPELINE_SOURCE == "push"
+        - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_PIPELINE_SOURCE == "web"
+    script:
+        - export SITE_PUBLIC_BASE="${SITE_PUBLIC_BASE:-$CI_PAGES_URL}"
+        - npm ci
+        - npm run build
+        - mv dist public
+    artifacts:
+        paths:
+            - public

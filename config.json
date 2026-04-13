@@ -1,0 +1,30 @@
+{
+  "site": {
+    "origin": "",
+    "basePath": ""
+  },
+  "seo": {
+    "title": "SBTI 人格测试 - 发现你的独特人格类型",
+    "description": "SBTI人格测试，基于心理学维度的人格分析工具，通过15个维度深度解析你的性格特征，发现最匹配的人格类型。",
+    "keywords": "SBTI,人格测试,MBTI,性格测试,十五维度,人格分析,心理测试",
+    "robots": "index, follow",
+    "ogSiteName": "SBTI 人格测试",
+    "ogLocale": "zh_CN",
+    "ogTitle": null,
+    "ogDescription": null,
+    "ogImagePath": "/image/cover.jpg",
+    "ogImageType": "image/jpeg",
+    "ogImageWidth": 1200,
+    "ogImageHeight": 630,
+    "ogImageAlt": "SBTI 人格测试：十五维度人格分析",
+    "twitterCard": "summary_large_image",
+    "twitterSite": null
+  },
+  "relatedLinks": [
+    { "name": "GitHub", "url": "https://github.com/SBTIAI/sbti-test" }
+  ],
+  "friendLinks": [
+    { "name": "备用站1", "url": "https://sbtiai.github.io/sbti-test/" },
+    { "name": "备用站2", "url": "https://sbtiai.github.io/sbti-test/" }
+  ]
+}

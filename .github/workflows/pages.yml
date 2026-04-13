@@ -1,0 +1,62 @@
+# 将 dist/ 部署到 GitHub Pages（源选「GitHub Actions」）
+# 构建前写入 SITE_PUBLIC_BASE，供 canonical / og:url / og:image 绝对地址使用
+name: Deploy GitHub Pages
+
+on:
+    push:
+        branches: [main, master]
+    workflow_dispatch:
+
+permissions:
+    contents: read
+    pages: write
+    id-token: write
+
+concurrency:
+    group: pages
+    cancel-in-progress: false
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: "22"
+                  cache: npm
+
+            - run: npm ci
+
+            - name: SEO public URL (GitHub Pages)
+              env:
+                  REPO_VAR_BASE: ${{ vars.SITE_PUBLIC_BASE }}
+              run: |
+                  if [ -n "$REPO_VAR_BASE" ]; then
+                    echo "SITE_PUBLIC_BASE=${REPO_VAR_BASE}" >> "$GITHUB_ENV"
+                    exit 0
+                  fi
+                  OWNER="${{ github.repository_owner }}"
+                  REPO="${{ github.event.repository.name }}"
+                  if [ "$REPO" = "${OWNER}.github.io" ]; then
+                    echo "SITE_PUBLIC_BASE=https://${OWNER}.github.io" >> "$GITHUB_ENV"
+                  else
+                    echo "SITE_PUBLIC_BASE=https://${OWNER}.github.io/${REPO}" >> "$GITHUB_ENV"
+                  fi
+
+            - run: npm run build
+
+            - uses: actions/upload-pages-artifact@v4
+              with:
+                  path: dist
+
+    deploy:
+        runs-on: ubuntu-latest
+        needs: build
+        environment:
+            name: github-pages
+            url: ${{ steps.deployment.outputs.page_url }}
+        steps:
+            - uses: actions/deploy-pages@v5
+              id: deployment
