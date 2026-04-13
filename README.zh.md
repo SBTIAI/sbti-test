@@ -8,6 +8,7 @@
 
 - **GitHub Pages：** [sbtiai.github.io/sbti-test](https://sbtiai.github.io/sbti-test/)
 - **Vercel：** [sbitai.vercel.app](https://sbitai.vercel.app/)
+- **Netlify：** [sbitai.netlify.app](https://sbitai.netlify.app/)
 
 ---
 
