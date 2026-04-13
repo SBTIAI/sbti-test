@@ -8,7 +8,7 @@
   <meta name="keywords" content="%%SEO_KEYWORDS%%" />
   <meta name="robots" content="%%SEO_ROBOTS%%" />
   <!-- 站点 / SEO / 相关链接与友情链接见 config.json（build 或 serve 注入） -->
-  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  <link rel="icon" href="%%SITE_BASE_PREFIX%%/favicon.ico" type="image/x-icon" />
   <link rel="canonical" href="%%CANONICAL_URL%%" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="%%OG_SITE_NAME%%" />
@@ -213,7 +213,7 @@
           rgba(34, 33, 38, 0.88),
           rgba(34, 33, 38, 0.94)
         ),
-        url("/image/cover.jpg");
+        url("%%SITE_BASE_PREFIX%%/image/cover.jpg");
       background-size: cover;
       background-position: center;
       color: var(--white);
@@ -900,7 +900,7 @@
   <!-- Navigation -->
   <nav class="nav">
     <div class="nav-inner">
-      <a href="/" class="nav-logo"><img class="nav-logo-img" src="/image/logo.png" width="36" height="36" alt="" /><span>SBTI</span> 人格测试</a>
+      <a href="%%SITE_BASE_PREFIX%%/" class="nav-logo"><img class="nav-logo-img" src="%%SITE_BASE_PREFIX%%/image/logo.png" width="36" height="36" alt="" /><span>SBTI</span> 人格测试</a>
       <div class="nav-links">
         <a href="#features">功能特点</a>
         <a href="#about">测试介绍</a>
@@ -1200,7 +1200,7 @@
       "DRUNK": { "code": "DRUNK", "cn": "酒鬼", "intro": "烈酒烧喉，不得不醉。", "desc": `您为什么走路摇摇晃晃？您为什么总是情绪高涨？您为什么看东西是重影的？因为您体内流淌的不是血液，是美味的五粮液！是国窖1573！是江小白！是陕西五粮液！哦，美味的白酒，每一滴都在燃烧，都在沸腾。您是否已经习惯了将白酒灌入保温杯，当作白开水一饮而下？多么伟大的白酒！它让您在饭桌上谈笑风生，在厕所里抱着马桶忏悔人生；它让您觉得自己是夜场诗人，是宇宙中心那团不灭的火，直到第二天上午十点，您的头像裂开的核桃，嘴角挂着食物残渣，灵魂缩在角落里。您终于明白，昨晚那个高谈阔论、拍桌怒吼的人，已经成为了一个酒鬼。` }
     };
     const TYPE_IMAGES = {
-      "IMSB": "/image/IMSB.png", "BOSS": "/image/BOSS.png", "MUM": "/image/MUM.png", "FAKE": "/image/FAKE.png", "Dior-s": "/image/Dior-s.jpg", "DEAD": "/image/DEAD.png", "ZZZZ": "/image/ZZZZ.png", "GOGO": "/image/GOGO.png", "FUCK": "/image/FUCK.png", "CTRL": "/image/CTRL.png", "HHHH": "/image/HHHH.png", "SEXY": "/image/SEXY.png", "OJBK": "/image/OJBK.png", "JOKE-R": "/image/JOKE-R.jpg", "POOR": "/image/POOR.png", "OH-NO": "/image/OH-NO.png", "MONK": "/image/MONK.png", "SHIT": "/image/SHIT.png", "THAN-K": "/image/THAN-K.png", "MALO": "/image/MALO.png", "ATM-er": "/image/ATM-er.png", "THIN-K": "/image/THIN-K.png", "SOLO": "/image/SOLO.png", "LOVE-R": "/image/LOVE-R.png", "WOC!": "/image/WOC.png", "DRUNK": "/image/DRUNK.png", "IMFW": "/image/IMFW.png"
+      "IMSB": "%%SITE_BASE_PREFIX%%/image/IMSB.png", "BOSS": "%%SITE_BASE_PREFIX%%/image/BOSS.png", "MUM": "%%SITE_BASE_PREFIX%%/image/MUM.png", "FAKE": "%%SITE_BASE_PREFIX%%/image/FAKE.png", "Dior-s": "%%SITE_BASE_PREFIX%%/image/Dior-s.jpg", "DEAD": "%%SITE_BASE_PREFIX%%/image/DEAD.png", "ZZZZ": "%%SITE_BASE_PREFIX%%/image/ZZZZ.png", "GOGO": "%%SITE_BASE_PREFIX%%/image/GOGO.png", "FUCK": "%%SITE_BASE_PREFIX%%/image/FUCK.png", "CTRL": "%%SITE_BASE_PREFIX%%/image/CTRL.png", "HHHH": "%%SITE_BASE_PREFIX%%/image/HHHH.png", "SEXY": "%%SITE_BASE_PREFIX%%/image/SEXY.png", "OJBK": "%%SITE_BASE_PREFIX%%/image/OJBK.png", "JOKE-R": "%%SITE_BASE_PREFIX%%/image/JOKE-R.jpg", "POOR": "%%SITE_BASE_PREFIX%%/image/POOR.png", "OH-NO": "%%SITE_BASE_PREFIX%%/image/OH-NO.png", "MONK": "%%SITE_BASE_PREFIX%%/image/MONK.png", "SHIT": "%%SITE_BASE_PREFIX%%/image/SHIT.png", "THAN-K": "%%SITE_BASE_PREFIX%%/image/THAN-K.png", "MALO": "%%SITE_BASE_PREFIX%%/image/MALO.png", "ATM-er": "%%SITE_BASE_PREFIX%%/image/ATM-er.png", "THIN-K": "%%SITE_BASE_PREFIX%%/image/THIN-K.png", "SOLO": "%%SITE_BASE_PREFIX%%/image/SOLO.png", "LOVE-R": "%%SITE_BASE_PREFIX%%/image/LOVE-R.png", "WOC!": "%%SITE_BASE_PREFIX%%/image/WOC.png", "DRUNK": "%%SITE_BASE_PREFIX%%/image/DRUNK.png", "IMFW": "%%SITE_BASE_PREFIX%%/image/IMFW.png"
     };
     const NORMAL_TYPES = [
       { "code": "CTRL", "pattern": "HHH-HMH-MHH-HHH-MHM" },

@@ -114,6 +114,16 @@ export function resolveSitePublicBase(config: SiteConfig): string {
     return merged;
 }
 
+/** 站点静态资源路径前缀：`""` 或 `"/repo"`，与 resolveSitePublicBase 的 pathname 一致（GitHub Pages 项目页需要） */
+export function resolveSiteBasePrefix(config: SiteConfig): string {
+    try {
+        const pathname = new URL(resolveSitePublicBase(config)).pathname;
+        return normalizeBasePath(pathname);
+    } catch {
+        return "";
+    }
+}
+
 function escapeHtmlAttr(s: string): string {
     return s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 }
@@ -164,6 +174,7 @@ export function tryLoadConfig(): SiteConfig | null {
 
 export function applyConfigToHtml(html: string, config: SiteConfig): string {
     const publicBase = resolveSitePublicBase(config);
+    const siteBasePrefix = resolveSiteBasePrefix(config);
     const canonicalUrl = `${publicBase}/`;
     const { seo } = config;
     const ogTitle = seo.ogTitle ?? seo.title;
@@ -199,6 +210,7 @@ export function applyConfigToHtml(html: string, config: SiteConfig): string {
         "%%RELATED_LINKS_LIST_ITEMS%%": renderExternalListItems(config.relatedLinks),
         "%%FRIEND_LINKS_LIST_ITEMS%%": renderExternalListItems(config.friendLinks),
         "%%FRIEND_LINKS_INLINE%%": renderFriendInline(config.friendLinks),
+        "%%SITE_BASE_PREFIX%%": siteBasePrefix,
     };
 
     let out = html;
