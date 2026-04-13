@@ -4,6 +4,11 @@ Static personality-test site: build copies `template/` → `dist/` and injects [
 
 **[中文说明 →](./README.zh.md)**
 
+## Demo
+
+- **GitHub Pages:** [sbtiai.github.io/sbti-test](https://sbtiai.github.io/sbti-test/)
+- **Vercel:** [sbitai.vercel.app](https://sbitai.vercel.app/)
+
 ---
 
 ## Quick start

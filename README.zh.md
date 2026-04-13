@@ -4,6 +4,11 @@
 
 **[English README →](./README.md)**
 
+## 在线演示
+
+- **GitHub Pages：** [sbtiai.github.io/sbti-test](https://sbtiai.github.io/sbti-test/)
+- **Vercel：** [sbitai.vercel.app](https://sbitai.vercel.app/)
+
 ---
 
 ## 本地运行
