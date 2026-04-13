@@ -63,7 +63,28 @@ export function resolveSitePublicBase(config: SiteConfig): string {
     let basePath = normalizeBasePath(basePathRaw);
 
     if (!envOrigin && !fileOrigin) {
-        if (process.env.VERCEL_URL) {
+        // GitHub Actions：build / pages 未显式写 SITE_PUBLIC_BASE 时，按仓库推断 GitHub Pages 形态 URL
+        if (process.env.GITHUB_ACTIONS === "true" && process.env.GITHUB_REPOSITORY) {
+            const [owner, ...rest] = process.env.GITHUB_REPOSITORY.split("/");
+            const repo = rest.join("/");
+            if (owner && repo) {
+                if (repo === `${owner}.github.io`) {
+                    origin = `https://${owner}.github.io`;
+                    basePath = "";
+                } else {
+                    origin = `https://${owner}.github.io`;
+                    basePath = normalizeBasePath(`/${repo}`);
+                }
+            }
+        } else if (process.env.GITLAB_CI === "true" && process.env.CI_PAGES_URL) {
+            try {
+                const u = new URL(process.env.CI_PAGES_URL);
+                origin = u.origin;
+                basePath = normalizeBasePath(u.pathname);
+            } catch {
+                /* ignore */
+            }
+        } else if (process.env.VERCEL_URL) {
             origin = `https://${process.env.VERCEL_URL.replace(/^https?:\/\//i, "").replace(/\/$/, "")}`;
         } else if (process.env.URL && /^https?:\/\//i.test(process.env.URL)) {
             try {
