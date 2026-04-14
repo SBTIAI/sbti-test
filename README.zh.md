@@ -6,9 +6,12 @@
 
 ## 在线演示
 
-- **GitHub Pages：** [sbtiai.github.io/sbti-test](https://sbtiai.github.io/sbti-test/)
-- **Vercel：** [sbitai.vercel.app](https://sbitai.vercel.app/)
-- **Netlify：** [sbitai.netlify.app](https://sbitai.netlify.app/)
+- **GitHub Pages:** [sbtiai.github.io/sbti-test](https://sbtiai.github.io/sbti-test/)
+- **Vercel:** [sbtiai.vercel.app](https://sbtiai.vercel.app/)
+- **Netlify:** [sbtiai.netlify.app](https://sbtiai.netlify.app/)
+- **Cloudflare Pages:** [sbtiais.pages.dev](https://sbtiais.pages.dev/)
+- **GitLab Pages:** [sbti-test-7f52e1.gitlab.io](https://sbti-test-7f52e1.gitlab.io/)
+
 
 ---
 
