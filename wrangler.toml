@@ -4,6 +4,6 @@
 # https://developers.cloudflare.com/pages/functions/wrangler-configuration/
 #
 # Workers 静态资源部署另见 `wrangler.worker.toml`（`npm run deploy:worker`），勿与 Pages 混用
-name = "anynavs"
+name = "sbti"
 compatibility_date = "2026-04-07"
 pages_build_output_dir = "dist"

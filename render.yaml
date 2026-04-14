@@ -1,0 +1,11 @@
+# https://render.com/docs/blueprint-spec
+# Static site: build → dist/ (same as vercel.json / netlify.toml)
+services:
+    - type: web
+      name: sbti-test
+      runtime: static
+      buildCommand: npm ci && npm run build
+      staticPublishPath: ./dist
+      envVars:
+          - key: NODE_VERSION
+            value: "22"

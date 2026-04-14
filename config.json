@@ -25,7 +25,8 @@
   ],
   "friendLinks": [
     { "name": "备用站1", "url": "https://sbtiai.github.io/sbti-test/" },
-    { "name": "备用站2", "url": "https://sbitai.vercel.app/" },
-    { "name": "备用站3", "url": "https://sbtiai.netlify.app/" }
+    { "name": "备用站2", "url": "https://sbtiai.vercel.app/" },
+    { "name": "备用站3", "url": "https://sbtiai.netlify.app/" },
+    { "name": "备用站4", "url": "https://sbtiais.pages.dev/" }
   ]
 }

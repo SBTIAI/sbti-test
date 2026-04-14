@@ -7,8 +7,9 @@ Static personality-test site: build copies `template/` → `dist/` and injects [
 ## Demo
 
 - **GitHub Pages:** [sbtiai.github.io/sbti-test](https://sbtiai.github.io/sbti-test/)
-- **Vercel:** [sbitai.vercel.app](https://sbitai.vercel.app/)
-- **Netlify:** [sbitai.netlify.app](https://sbitai.netlify.app/)
+- **Vercel:** [sbtiai.vercel.app](https://sbtiai.vercel.app/)
+- **Netlify:** [sbtiai.netlify.app](https://sbtiai.netlify.app/)
+- **Cloudflare Pages:** [sbtiais.pages.dev](https://sbtiais.pages.dev/)
 
 ---
 
@@ -35,6 +36,8 @@ Repository: **`https://github.com/SBTIAI/sbti-test`**
 | **Netlify** | [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/SBTIAI/sbti-test) |
 | **Cloudflare Pages** | [![Deploy to Cloudflare Pages](https://img.shields.io/badge/Deploy-Cloudflare%20Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://dash.cloudflare.com/pages/new) |
 | **Render** | [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/SBTIAI/sbti-test) |
+
+
 
 Manual settings (if the wizard asks):
 
